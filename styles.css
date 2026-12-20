@@ -1070,6 +1070,11 @@ textarea { resize: vertical; }
 .legal__block h2 { font-size: 1.1rem; margin-bottom: 0.5em; }
 .legal__block p { color: var(--text-muted); font-size: 0.95rem; margin: 0; }
 .legal__block a { color: var(--accent-light); text-decoration: underline; }
+.legal__block p + p, .legal__block p + ul, .legal__block ul + p, .legal__block p + .legal__table { margin-top: 0.9em; }
+.legal__block ul { color: var(--text-muted); font-size: 0.95rem; list-style: disc; padding-left: 1.2em; }
+.legal__table { width: 100%; border-collapse: collapse; font-size: 0.9rem; color: var(--text-muted); }
+.legal__table th, .legal__table td { padding: 10px 12px; border: 1px solid var(--border-soft); text-align: left; vertical-align: top; overflow-wrap: break-word; hyphens: auto; }
+.legal__table th { color: var(--text-primary); background: var(--bg-panel); }
 
 /* ---------- Projects (Projekte) ---------- */
 .projects__grid {
