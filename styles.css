@@ -1083,6 +1083,7 @@ textarea { resize: vertical; }
   gap: 32px;
   margin-top: 48px;
 }
+.project-card:only-child { max-width: 544px; }
 .project-card {
   background: var(--bg-panel);
   border: 1px solid var(--border-soft);
